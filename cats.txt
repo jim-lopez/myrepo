@@ -1,3 +1,5 @@
 Ada is an awesome cat. She is very friendly. She is a brown tabby, or as Filipinos call it, a tilapia tabby.
 
 The latest release of our code will include an expose on Maine Coon cats. It should focus on a specific Maine Coon -- Alfy whose full name is Alfonso Brandy Macayan Lopez.
+
+This is an addition to test browser uploads.
